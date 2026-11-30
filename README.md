@@ -79,6 +79,7 @@ Currently, I'm building **Zyperz**, a cybersecurity platform focused on making s
 
 - GitHub: [@anuram0](https://github.com/anuram0)
 - Website: [zyperz.com](https://zyperz.com)
+- LinkedIn: [Anuram Balakiruba](https://www.linkedin.com/in/anuram-balakiruba)
 
 ---
 
